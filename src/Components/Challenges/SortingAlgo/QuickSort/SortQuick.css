@@ -1,0 +1,20 @@
+.quickSort {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quickSort img {
+  margin: none;
+  padding: none;
+  width: 80%;
+  height: fit-content;
+  align-self: center;
+}
+
+.galleryButton {
+  margin: none;
+  padding: none;
+  border: none;
+  background-color: rgba(255, 0, 0, 0);
+}
